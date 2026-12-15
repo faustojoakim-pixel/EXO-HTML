@@ -1,0 +1,31 @@
+div,
+p {
+  width: 200px;
+  height: 200px;
+  margin: 20px;
+  border: 2px solid black;
+}
+
+.universelle {
+  background: linear-gradient(to bottom left, red, green, blue);
+}
+
+.universelle2 {
+  background: linear-gradient(-70deg, yellow, purple 25%);
+}
+
+p {
+  background: linear-gradient(rgba(255, 255, 255, 0.5), rgba(0, 0, 0, 0.5));
+}
+
+.universelle3 {
+  background: radial-gradient(rgb(149, 199, 216), pink);
+}
+
+.universelle4 {
+  background: repeating-radial-gradient(black, white 10px);
+}
+
+.universelle4:hover {
+  background: repeating-radial-gradient(white, black 10px);
+}

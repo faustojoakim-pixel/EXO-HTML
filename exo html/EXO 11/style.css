@@ -1,0 +1,27 @@
+table {
+  border: 4px double blueviolet;
+  border-collapse: collapse;
+}
+
+caption {
+  color: blueviolet;
+  font-weight: bold;
+}
+
+th,
+td {
+  border: 2px solid black;
+  text-align: center;
+}
+
+thead {
+  background-color: lightblue;
+}
+
+.ghibli {
+  margin-top: 40px;
+}
+
+.ghibli thead {
+  background-color: lightgreen;
+}

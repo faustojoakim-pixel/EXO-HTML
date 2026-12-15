@@ -1,0 +1,13 @@
+body {
+  background-color: rgb(142, 41, 236);
+}
+.boite {
+  width: 300px;
+  height: 150px;
+  margin: 100px auto;
+  background-color: steelblue;
+
+  box-shadow:
+    -25px -25px 50px white,
+    20px 20px 40px black;
+}
