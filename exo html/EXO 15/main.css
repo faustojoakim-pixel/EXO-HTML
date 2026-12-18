@@ -1,0 +1,119 @@
+
+
+
+.grid {
+
+    display:grid;
+    grid-template-rows:70px;
+    height: 150px;
+    width: 700px;
+    border:solid 2px red;
+    row-gap:1em;
+    
+}
+
+.grid1{
+    display:grid;
+    grid-template-rows:70px;
+    height: 150px;
+    width: 700px;
+    border:solid 2px red;
+    row-gap:1em;
+
+.boite1 {
+    border: 2px solid black;
+    background-color: rgb(46, 46, 223);
+    height: auto;
+    width: auto;
+    text-align: center;
+    grid-column-start:3;
+    grid-row:2;
+   
+}
+
+.boite2{
+    border: 2px solid black;
+    background-color: rgb(46, 46, 223);
+    text-align: center;
+    grid-column:1;
+    grid-row:1;
+
+
+}
+
+.boite3{
+    border: 2px solid black;
+    background-color: rgb(46, 46, 223);
+    text-align: center;
+    grid-column:1 span 2;
+    grid-row:3;
+
+
+}
+}
+
+.boite1 {
+    border: 2px solid black;
+    background-color: rgb(46, 46, 223);
+    text-align: center;
+    grid-column-start:2;
+    grid-row-start:2;
+   
+   
+   
+}
+
+.boite2 {
+ 
+    background-color: rgb(112, 18, 18);
+    grid-column-start: 1;
+    grid-row-start: 1;
+    text-align: center;
+}
+
+.boite3{
+    
+    background-color: aquamarine;
+    grid-column-start: 1;
+    grid-row-start: 2;
+    text-align: center;
+}
+
+.grid2{
+display:grid;
+    grid-template-rows:70px;
+    height: 150px;
+    width: 700px;
+    border:solid 2px red;
+    row-gap:1em;
+
+.boite1 {
+    border: 2px solid black;
+    background-color: rgb(46, 46, 223);
+    text-align: center;
+    grid-column-start:3;
+    grid-row:2;
+   
+}
+
+.boite2{
+    border: 2px solid black;
+    background-color: rgb(46, 46, 223);
+    text-align: center;
+    grid-column:1;
+    grid-row:1;
+
+
+}
+
+.boite3{
+    border: 2px solid black;
+    background-color: rgb(46, 46, 223);
+    text-align: center;
+    grid-column:1;
+    grid-row:3;
+
+
+}
+
+}

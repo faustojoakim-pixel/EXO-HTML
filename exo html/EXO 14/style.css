@@ -1,0 +1,43 @@
+
+
+
+
+
+
+
+form {
+    height:250px;
+    width:400px;
+    background-color:lightgrey;
+    border:black;
+}
+
+ h1 {
+    font-end:bold;
+    text-align:center;
+
+}
+
+label{
+     
+}
+
+.pseudo, .mdp{
+    margin:0px 0px 0px 30px;
+    text-align:center;
+}
+
+.checkbox {
+    margin:0px 10px 0px 30px;
+}
+
+.boutons {
+  margin:20px 0px 0px 0px;
+  padding:5px;
+}
+
+.boutons:hover {
+    background-color:black;
+    color:white;
+
+}
