@@ -1,0 +1,21 @@
+@font-face {
+    font-family: "Breezy Pro";
+    src: url("../font/breezy-pro-cdnfonts/Breezy-Pro-Italic-BF654ca01b7bc17.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Breezy Pro";
+    src: url("../font/breezy-pro-cdnfonts/Breezy-Pro-BF654ca01b14d1a.ttf") format("truetype");
+    font-weight: normal;
+    font-style: italic;
+}
+
+p {
+    font-family: "Breezy Pro", sans-serif;
+}
+
+h1 {
+    font-family: "Breezy Pro", sans-serif;
+}                         
