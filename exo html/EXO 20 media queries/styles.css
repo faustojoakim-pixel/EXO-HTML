@@ -1,0 +1,140 @@
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --accent: #2563eb;
+  --gap: 1rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.site-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem;
+  background: rgb(132, 168, 132);
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.container {
+  padding: 1rem;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 1.5rem;
+  margin-top: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--gap);
+}
+
+.card {
+  background: var(--surface);
+  padding: 1.25rem;
+  border-radius: 0.75rem;
+  border: 1px solid #e2e8f0;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+/* À compléter : media queries */
+/*Resolution pour tablette Breakpoint 1*/
+@media screen and (min-width: 37.5em) {
+    .site-header
+    {
+        flex-direction:row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 1.5rem;
+        background-color: rgb(132, 168, 132);
+    }
+
+    .nav {
+        flex-direction: row;
+        gap:1.25rem;
+      
+
+    }
+   
+    .container {
+        padding: 2rem 1.5rem;
+
+    }
+
+    h1 {
+        font-size:2rem;
+
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+} 
+
+/*Resolution Ordinateur Breakpoint */
+@media (min-width: 64em){
+.site-header {
+    padding:1.25rem 3rem;
+    background-color: rgb(132, 168, 132);
+}
+
+.logo {
+    font-size: 1.6rem;
+}
+
+.container {
+    padding:3rem;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+.grid{
+    grid-template-columns: repeat (4,1fr);
+}
+}
+
+/*media querie utilisateur*/
+@media (prefers-color-scheme: dark){
+    body {
+        background-color: #030303;
+        color: rgb(223, 173, 47);
+    }
+}
+
+/*media querie reduction animation */
+@media (prefers-reduced-motion) {
+    .card {
+        transition:none;
+    }
+
+    .card:hover {
+        transform:none;
+    }
+}
