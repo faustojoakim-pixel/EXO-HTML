@@ -1,0 +1,174 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    line-height:1.4;
+    background:linear-gradient(#897ca7,#803e90)
+
+}
+
+img {
+    display:block;
+    width:100%;
+    object-fit: cover;
+    background-color: rgb(146, 72, 146)
+}
+
+.carte {
+     background-color:green;
+     border: 1px solid #333;
+     border-radius: 12px;
+     padding: 16px; 
+      
+
+}
+
+h2 {
+    margin: 12px 0 20px;
+}
+
+.site-header {
+    background-color: green;
+}
+
+.banniere {
+    height:180px;
+}
+
+h1 {
+    padding: 28px 12px;
+    text-align: center;
+    font-size: bold;
+}
+
+.menu {
+    margin:16px;
+}
+
+.menu ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    list-style: none;
+}
+
+.menu a,
+.site-footer a {
+    display:block;
+    padding: 8px 10px;
+    background-color:pink;
+    color:white;
+    text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus-visible,
+.site-footer a:hover,
+.site-footer a:focus-visible {
+    background-color: violet;
+}
+
+main {
+    display:grid;
+    gap: 16px;
+}
+
+.articles {
+    display:grid;
+    gap:16px;
+}
+
+.articles img {
+    aspect-ratio: 4/3;
+}
+
+.articles p {
+    margin: 12px 0;
+    padding: 8px;
+    border-radius: 8px;
+    background-color: lightgreen
+}
+
+.galerie images {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: minmax(0, 220px);
+    gap: 16px;
+}
+
+
+.galerie-images img {
+    aspect-ratio: 1;
+    border-radius: 6px;
+}
+
+.site-footer {
+    background-color: green;
+    padding: 20px 16px;
+}
+
+.site-footer nav {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap: 16px;
+}
+
+@media (min-width: 600px) {
+    .banniere{
+        height: 260px;
+    }
+
+
+.galerie-images {
+    grid-template-columns: repeat(3,minmax(0,220px));
+}
+}
+
+@media (min-width: 1000px) {
+    .banniere {
+        height: 340px;
+    }
+
+    .page {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr) 240px; /* menu | articles | galerie */
+        align-items: start;
+        gap: 20px 40px;
+        padding: 20px 36px;
+    }
+
+    .menu {
+        margin: 0;
+    }
+
+    .menu ul {
+        flex-direction: column;
+        gap: 2px;
+    }
+
+    .galerie-images {
+        grid-template-columns: 200px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .article-contenu {
+        display: flex;
+        gap: 10px;
+    }
+
+    .article-contenu img {
+        width: 400px;
+        flex-shrink: 0;
+    }
+
+    .article-contenu p {
+        flex: 1;
+    }
+}
